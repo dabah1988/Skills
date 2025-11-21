@@ -1,0 +1,69 @@
+/* Card SQL Server */
+.skill-card.sql-server {
+  background-color: #1b1b1b;
+  border: 2px solid #0078d7; /* bleu SQL Server */
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  color: #f0f0f0;
+  box-shadow: 0 4px 15px rgba(0, 120, 215, 0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-card.sql-server:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 120, 215, 0.6);
+}
+
+/* Header with icon */
+.skill-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.skill-header .skill-icon {
+  width: 50px;
+  height: 50px;
+}
+
+.skill-header a {
+  color: #00d0ff;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.skill-header a:hover {
+  color: #ffd700;
+}
+
+/* Context paragraph */
+.skill-context {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  line-height: 1.5;
+  color: #c0c0c0;
+}
+
+/* Details list */
+.skill-details {
+  list-style-type: disc;
+  margin-left: 20px;
+  color: #e0e0e0;
+}
+
+.skill-details li {
+  margin-bottom: 8px;
+  position: relative;
+}
+
+/* Add small colored bullets */
+.skill-details li::before {
+  content: '•';
+  color: #0078d7;
+  position: absolute;
+  left: -15px;
+}

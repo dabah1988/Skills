@@ -1,0 +1,61 @@
+/* Fond sombre et centré */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0e0e0e;
+  font-family: 'Courier New', Courier, monospace;
+  color: #ffffff;
+}
+
+/* Conteneur central */
+.construction-container {
+  text-align: center;
+  padding: 40px;
+  border: 2px dashed #00ffcc;
+  border-radius: 15px;
+  background-color: #1c1c1c;
+  box-shadow: 0 0 20px #00ffcc70;
+}
+
+/* Titre */
+.construction-box h1 {
+  font-size: 2.5rem;
+  color: #00ffcc;
+  text-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc70;
+  margin-bottom: 20px;
+}
+
+/* Texte */
+.construction-box p {
+  font-size: 1.2rem;
+  color: #cccccc;
+  margin-bottom: 30px;
+}
+
+/* Loader style terminal */
+.loader {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.loader span {
+  width: 15px;
+  height: 15px;
+  background-color: #00ffcc;
+  border-radius: 50%;
+  display: inline-block;
+  animation: blink 1.2s infinite;
+}
+
+.loader span:nth-child(2) { animation-delay: 0.2s; }
+.loader span:nth-child(3) { animation-delay: 0.4s; }
+.loader span:nth-child(4) { animation-delay: 0.6s; }
+
+@keyframes blink {
+  0%, 80%, 100% { opacity: 0; }
+  40% { opacity: 1; }
+}
